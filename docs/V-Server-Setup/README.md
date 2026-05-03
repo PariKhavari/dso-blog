@@ -21,15 +21,15 @@ The setup includes:
 
 ## Table of Contents
 
-[Project Goal](#project-goal)
-[Server Access](#server-access)
-[SSH Key Generate and Authentication](#ssh-key-generate-and-authentication)
-[Disable Password Login](#disable-password-login)
-[Git Configuration](#git-configuration)
-[GitHub SSH Key on the Server](#github-ssh-key-on-the-server)
-[NGINX Installation](#nginx-installation)
-[Custom NGINX Configuration](#custom-nginx-configuration)
-[Testing](#testing)
+1. [Project Goal](#project-goal)
+2. [Server Access](#server-access)
+3. [SSH Key Generate and Authentication](#ssh-key-generate-and-authentication)
+4. [Disable Password Login](#disable-password-login)
+5. [Git Configuration](#git-configuration)
+6. [GitHub SSH Key on the Server](#github-ssh-key-on-the-server)
+7. [NGINX Installation](#nginx-installation)
+8. [Custom NGINX Configuration](#custom-nginx-configuration)
+9. [Testing](#testing)
 
 ---
 
